@@ -38,6 +38,8 @@ PPTX 使用原生文字、图形和分组，照片仍为位图；连接线可编
 
 ## 案例与来源
 
+参考画廊：[Top Conference Paper Figure Gallery](https://github.com/qwdwqfwq/topconf-paper-figure-gallery)。可用来寻找论文 teaser 和 method 图的构图、视觉表达与风格参考；借鉴前请回到原论文核对图注与上下文。
+
 [设计案例](references/design-cases.md)提供论文原文链接与图号，不打包第三方论文原图。不包含用户未公开论文、私人讨论案例或实验截图。
 
 来源与借鉴说明见 [sources.md](references/sources.md)。候选配色的对比度检查不等同于色觉缺陷模拟或用户验证；相关限制见 [color-accessibility.md](references/color-accessibility.md)。
